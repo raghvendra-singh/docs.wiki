@@ -61,3 +61,7 @@ public class DemoClass
         }
     }
 }
+
+******************
+
+reentrantLock can be used when we want to acquire lock in one method and want to release it in another method. This can't be achieved using synchronizing a block 
